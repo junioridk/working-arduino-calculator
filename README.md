@@ -15,5 +15,4 @@ using arduino uno and breadboard and lcd screen
 | Shipping (Amazon UK Standard Delivery) | Free delivery on orders over £35 | 1 | $0.00 | $0.00 | - |
 | **Total (Including Shipping)** | | | | **$110.00** | |
 
-
 <img width="1536" height="632" alt="Epic Albar-Hillar" src="https://github.com/user-attachments/assets/12004586-0d01-4fd3-95cf-628c080eadeb" />
